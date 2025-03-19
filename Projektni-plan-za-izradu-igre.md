@@ -1,10 +1,10 @@
 # 1. Opće informacije
 
-**Naziv tima:** GaFy  
-**Platforma:**  
-**Žanr:**  
-**Datum početka projekta:** 04.03.2025.  
-**Datum završetka projekta:**  
+**Naziv tima:** SigmaBoys  
+**Platforma:** Windows  
+**Žanr:** TTRPG  
+**Datum početka projekta:** 19.03.2025.  
+**Datum završetka projekta:**   
 
 ---
 
