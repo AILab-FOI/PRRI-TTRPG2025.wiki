@@ -60,9 +60,9 @@ Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
 |--------------|-------|-------------|
 | | Voditelj projekta | Koordinacija tima, praćenje napretka, komunikacija, izvještavanje. |
 | Jakov Malović | Programer | Razvoj mehanike igre, implementacija koda. |
-| | Dizajner | Kreiranje vizualnog identiteta igre, UI/UX dizajn. |
+| Sven Pavlić | Dizajner | Kreiranje vizualnog identiteta igre, UI/UX dizajn. |
 | Jakov Marčan | Zvuk i glazba | Implementacija zvučnih efekata i glazbe. |
-| Jakov Malović | Tester | Testiranje igre, izvještavanje o bugovima. |
+| Jakov Malović, Sven Pavlić | Tester | Testiranje igre, izvještavanje o bugovima. |
 
 ---
 
