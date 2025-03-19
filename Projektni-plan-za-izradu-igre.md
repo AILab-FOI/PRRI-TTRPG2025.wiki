@@ -59,10 +59,10 @@ Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
 | Ime i prezime | Uloga | Odgovornosti |
 |--------------|-------|-------------|
 | | Voditelj projekta | Koordinacija tima, praćenje napretka, komunikacija, izvještavanje. |
-| | Programer | Razvoj mehanike igre, implementacija koda. |
+| Jakov Malović | Programer | Razvoj mehanike igre, implementacija koda. |
 | | Dizajner | Kreiranje vizualnog identiteta igre, UI/UX dizajn. |
 | | Zvuk i glazba | Implementacija zvučnih efekata i glazbe. |
-| | Tester | Testiranje igre, izvještavanje o bugovima. |
+| Jakov Malović | Tester | Testiranje igre, izvještavanje o bugovima. |
 
 ---
 
