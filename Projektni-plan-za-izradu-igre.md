@@ -1,6 +1,6 @@
 # 1. Opće informacije
 
-**Naziv tima:** SigmaBoys  
+**Naziv tima:** RunicCircuit
 **Platforma:** Windows  
 **Žanr:** TTRPG  
 **Datum početka projekta:** 19.03.2025.  
