@@ -59,7 +59,7 @@
   - Implementacija Frontenda  
   - Testiranje tijekom razvoja  
   - Ravršno testiranje  
-  - Objava i prezentacija igre
+  - Objava i prezentacija aplikacije
   - **Planirani završetak:** 12. tjedan nastave  
 
 ## Rizici i mjere ublažavanja
@@ -78,17 +78,17 @@
   - Promocija putem **YouTube, Instagram, X, Facebook**.  
 
 - **Strategija monetizacije:**  
-  - Igra će biti **besplatna**.  
+  - Aplikacija će biti **besplatna**.  
 
 ---
 
 ## Dodaci  
-- **Reference:** Popis inspiracija i izvora za igru.  
+- **Reference:** Popis inspiracija i izvora za aplikaciju.  
 - **Izvori i licence:**  
   - Korišteni resursi (grafika, zvuk, video itd.).  
   - Licence (npr. **GPL, Creative Commons** itd.).  
 - **Rječnik:**  
-  - **Game master (GM)** = Osoba koja vodi igru.  
+  - **Game master (GM)** = Osoba koja vodi aplikaciju.  
 
 ### Dnevnik promjena  
 - **24.03.2025.** - Kreiranje dokumenta.  
