@@ -1,75 +1,75 @@
-# 1. Opće informacije
+# Projektni plan (prva iteracija)
 
-**Naziv tima:** RunicCircuit
-**Platforma:** Windows  
-**Žanr:** TTRPG  
-**Datum početka projekta:** 19.03.2025.  
-**Datum završetka projekta:**   
+## Opće informacije
+
+**Naziv tima:** ByteForge  
+**Platforma:** Windows i Linux  
+**Žanr:** Tabletop role-playing game  
+**Tema:** DnD Game master AI assistent  
+**Datum početka projekta:** 04.03.2025.  
+**Datum završetka projekta:** 21.5.2025.  
 
 ---
 
-# 2. Ciljevi projekta
+## Ciljevi projekta
 
-## Glavni cilj:
-Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
+**Glavni cilj:** Razviti i proširiti postojeći projekt sa AI asistentom za generiranje sadržaja.
 
-## Specifični ciljevi:
-- Razviti funkcionalnu i stabilnu verziju igre.
-- Uključiti osnovne i ključne mehanike.
+### Specifični ciljevi:
+- Razviti funkcionalnu i stabilnu verziju aplikacije.
+- Omogućiti generiranje dodatne priče likova uz pomoć AI.
+- Omogućiti generiranje CharacterSheet-a za potrebne likove.
 - Osigurati kvalitetan dizajn i korisničko iskustvo.
-- Pridržavati se ciljeva u pogledu rokova.
-- Dokumentirati razvojni proces.
+- Pripremiti i objaviti aplikaciju na platformi itch.io.
+- Dokumentirati razvoj u GitHub repozitoriju.
 - Izraditi završnu prezentaciju projekta.
 
 ---
 
-# 3. Gantogram
+## Projektne aktivnosti
 
-(Umetnite gantogram s vremenskim planom aktivnosti po tjednima.)
-
----
-
-# 4. Projektne aktivnosti
-
-| Tjedan (od početka nastave) | Aktivnost | Opis |
-|-----------------------------|-----------|------|
-| 2 | Planiranje istraživanje | Definiranje koncepta igre, razpodjela uloga, tehnička analiza. |
-| 3 | Izrada GD-d-a | Pisanje Game Design Documenta s ključnim detaljima. |
-| 5 | Razvoj prototipa | Implementacija osnovnih mehanika i testiranje ideja. |
-| 6-8 | Glavna implementacija | Razrada fizike, grafike, zvuka i dodatnih mehanika. |
-| 9 | Testiranje i ispravljanje grešaka | Interno testiranje i optimizacija igre. |
-| 10 | Dokumentacija i priprema za objavu | Dovršavanje GitHub repozitorija, izrada stranice i tehničke dokumentacije. |
-| 11 | Zatvoreno testiranje | Finalno testiranje, priprema prezentacije. |
-| 12 | Prezentacija projekta | Predstavljanje igre i rezultata rada. |
+| Tjedan | Aktivnost | Opis |
+|--------|----------|------|
+| 2 | **Planiranje i istraživanje** | Definiranje koncepta aplikacije, raspodjela uloga, tehnička analiza. |
+| 3-11 | **Izrada GDD-a** | Pisanje Game Design Documenta s ključnim detaljima. |
+| 4-8 | **Implementacija Frontenda** | Izrada sučelja za Game mastera i sučelja u RenPy za prikaz sadržaja. |
+| 4-10 | **Implementacija Backend-a** | Povezivanje aplikacije sa ChatGPT-om i implementacija funkcionalnosti za automatsko dodavanje sadržaja u foldere aplikacije. |
+| 4-11 | **Povezivanje Frontend-a i Backend-a** | Povezivanje oba sučelja sa logikom rada aplikacije. |
+| 4-11 | **Testiranje tijekom razvoja** | Tijekom cijelog razvoja aplikacije testirat će se implementirani dijelovi. |
+| 12 | **Završno testiranje** | Finalno testiranje, priprema prezentacije. |
+| 12 | **Objava i prezentacija projekta** | Objava aplikacije na Itch.io i predstavljanje rezultata rada. |
 
 ---
 
-# 5. Izlazi projekta
+## Izlazi projekta
 
-- **Igra:** Potpuno funkcionalna verzija igre spremna za igranje.
-- **GitHub Repozitorij:** Pohrana koda koji će biti dostupan u verzioniranom sustavu.
-- **Stranica o igri:** Prezentacija na Itch.io.
-- **Prezentacija:** Završno izlaganje procesa razvoja i rezultata projekta.
-- **GD:** Prezentacija za dokument.
+- **Aplikacija:** Potpuno funkcionalna verzija aplikacije spremna za korištenje.
+- **GitHub repozitorij:** Poveznica na kod aplikacije dostupna s verzioniranjem.
+- **Stranica za objavu aplikacije:** Poveznica na Itch.io.
+- **Prezentacija:** Završno izlaganje o procesu razvoja i rezultatu projekta.
+- **GDD:** Poveznica na dokument.
 
 ---
 
-# 6. Odgovornosti članova tima
+## Odgovornosti članova tima
 
 | Ime i prezime | Uloga | Odgovornosti |
-|--------------|-------|-------------|
-| | Voditelj projekta | Koordinacija tima, praćenje napretka, komunikacija, izvještavanje. |
-| Jakov Malović | Programer | Razvoj mehanike igre, implementacija koda. |
-| Sven Pavlić | Dizajner | Kreiranje vizualnog identiteta igre, UI/UX dizajn. |
-| Jakov Marčan | Zvuk i glazba | Implementacija zvučnih efekata i glazbe. |
-| Jakov Malović, Sven Pavlić | Tester | Testiranje igre, izvještavanje o bugovima. |
+|--------------|-------|--------------|
+| **Jakov Malović** | Voditelj projekta | Koordinacija tima, praćenje napretka, komunikacija, izvještavanje. |
+| **Petar Tonković, Jakov Malović, Ivan Barišić, Jakov Marčan, Antonio Martinaga** | Backend Developer | Upravljanje API-om i poslovnom logikom, osigurati da aplikacija ispravno obrađuje podatke i komunicira s frontendom. |
+| **Antonio Martinaga, Sven Pavlić** | Frontend Developer | Izrada sučelja za Game mastera i izrada sučelja u RenPy. |
+| **Sven Pavlić** | Dizajner | Kreiranje vizualnog identiteta aplikacije, UI/UX dizajn. |
+| **Svi članovi tima** | Tester | Testiranje aplikacije, izvještavanje o bugovima. |
 
 ---
 
-# 7. Rizici i mjere ublažavanja
+## Rizici i mjere ublažavanja
 
 | Rizik | Vjerojatnost | Utjecaj | Mjere ublažavanja |
-|-------|------------|---------|------------------|
-| Kašnjenje u razvoju | Srednja | Visok | Redovni sastanci, praćenje gantograma. |
-| Tehnički problemi | Srednji | Srednji | Dokumentacija i planiranje alternativnih rješenja. |
+|--------|------------|--------|-----------------|
+| Kašnjenje u razvoju | Srednja | Visok | Redoviti sastanci, praćenje gantograma. |
+| Tehnički problemi | Visoka | Srednji | Dokumentacija i planiranje alternativnih rješenja. |
 | Nedostatak resursa | Niska | Visok | Osiguranje potrebnih alata i materijala unaprijed. |
+| Član tima ne izvršava svoje obaveze na vrijeme | Niska | Visok | Razgovor voditelja i člana tima, ako neuspješno prijava člana tima profesoru. |
+
+---
