@@ -15,6 +15,10 @@
 
 **Glavni cilj:** Razviti i proširiti postojeći projekt sa AI asistentom za generiranje sadržaja.
 
+## Gantogram
+
+![Online Gantt 20250327](https://github.com/user-attachments/assets/cedc6f8a-0e55-4ec7-8ed7-d9886b288e80)
+
 ### Specifični ciljevi:
 - Razviti funkcionalnu i stabilnu verziju aplikacije.
 - Omogućiti generiranje dodatne priče likova uz pomoć AI.
