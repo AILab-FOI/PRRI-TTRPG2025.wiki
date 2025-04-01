@@ -89,6 +89,7 @@
   - Licence (npr. **GPL, Creative Commons** itd.).  
 - **Rječnik:**  
   - **Game master (GM)** = Osoba koja vodi aplikaciju.  
+https://www.figma.com/design/L6c5ARPLsJA7vM3ZiavNRw/TTRPG?node-id=0-1&t=CD3KOEjF1Z3TZeAw-1
 
 ### Dnevnik promjena  
 - **24.03.2025.** - Kreiranje dokumenta.  
