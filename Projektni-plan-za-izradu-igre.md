@@ -17,7 +17,8 @@
 
 ## Gantogram
 
-![Online Gantt 20250327](https://github.com/user-attachments/assets/cedc6f8a-0e55-4ec7-8ed7-d9886b288e80)
+![Online Gantt 20250403](https://github.com/user-attachments/assets/df047939-bb5f-4d19-a3e7-b23ef50525b1)
+
 
 ### Specifični ciljevi:
 - Razviti funkcionalnu i stabilnu verziju aplikacije.
