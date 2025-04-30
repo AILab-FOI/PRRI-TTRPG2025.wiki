@@ -1,6 +1,6 @@
 # D&D Game Master Assistant  
 **Datum:** 27.03.2025  
-**Verzija:** 0.1.2 Pre Alpha  
+**Verzija:** 1.0.0
 **Autori:** Ivan Barišić, Jakov Malović, Jakov Marčan, Antonio Martinaga, Sven Pavlić, Petar Tonković  
 
 ---
@@ -29,17 +29,17 @@
 ## Korištenje
 - **Osnovne mehanike aplikacije:**  
   - GM sam u aplikacju dodaje sadržaje poput pozadina, likova i muzike.
-  - GM AI-u šalje upite pomoću koji AI-a generiran tekstualne sadržaje, npr. pozadina lika u TT igri.
+  - GM AI-u šalje upite pomoću kojih AI-a generiran tekstualne sadržaje, npr. pozadina lika u TT igri.
   - AI generirani sadržaj prikazuje se u **RenPy** sučelju.  
 
 - **Sučelje i korisničko iskustvo (UI/UX):**  
-  - Glavno sučelje za GM-a omogućuje slanje upita AI-u.  
-  - Sadržaj se prikazuje u **RenPy** sučelju.  
+  - Glavno sučelje za GM-a omogućuje slanje upita AI-u, te odabir pozadina, likova i glazbe koji će biti prikazani u RenPy
+  - Sadržaj se prikazuje u RenPy sučelju.  
 
 ---
 
 ## Priča i okružje  
-- **Narativ:** AI kreira priču prema upitu GM-a, kroz sučelje aplikacija pruža vizualne i tekstualne informacije igračima.  
+- **Narativ:** AI kreira priču prema upitu GM-a, koji hroz sučelje aplikacija pruža vizualne i tekstualne informacije igračima.  
 - **Postavke svijeta:** AI generira svijet prema upitu GM-a i unaprijed definiranih slika likova i pozadina.  
 - **Likovi:** GM kreira pozadinu likova putem AI upita.  
 
