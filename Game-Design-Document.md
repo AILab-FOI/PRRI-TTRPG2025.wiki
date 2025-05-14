@@ -1,4 +1,4 @@
-# D&D Game Master Assistant  
+# TT Game Master Assistant  
 **Datum:** 27.03.2025  
 **Verzija:** 1.0.0
 **Autori:** Ivan Barišić, Jakov Malović, Jakov Marčan, Antonio Martinaga, Sven Pavlić, Petar Tonković  
@@ -93,4 +93,4 @@
 https://www.figma.com/design/L6c5ARPLsJA7vM3ZiavNRw/TTRPG?node-id=0-1&t=CD3KOEjF1Z3TZeAw-1
 
 ### Dnevnik promjena  
-- **24.03.2025.** - Kreiranje dokumenta.  
+- **14.05.2025.** - Kreiranje dokumenta.  
