@@ -1,4 +1,4 @@
-# TT Game Master Assistant  
+# TTRPG Game Master Assistant
 **Datum:** 27.03.2025  
 **Verzija:** 1.0.0
 **Autori:** Ivan Barišić, Jakov Malović, Jakov Marčan, Antonio Martinaga, Sven Pavlić, Petar Tonković  
